@@ -1,0 +1,836 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schatten</title>
+    <meta name="description" content="Schatten - linkler ve profil">
+    <meta name="application-name" content="BerlinXR.cfd">
+
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+
+    <meta property="og:title" content="Schatten">
+    <meta property="og:description" content="Schatten - linkler ve profil">
+    <meta property="og:url" content="https://schatten.mauve.lol/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://schatten.mauve.lol/images/preview.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Schatten">
+    <meta name="twitter:description" content="Schatten - linkler ve profil">
+    <meta name="twitter:image" content="https://schatten.mauve.lol/images/preview.jpg">
+    <meta name="theme-color" content="#e3e3e3">
+
+    <link rel="icon" type="image/png" href="favicon.ico">
+
+    <link rel="stylesheet" type="text/css" href="css.css" media="all">
+
+
+</head>
+<body>
+
+    <div class="click-overlay" id="click-overlay">
+        <div class="click-text">Click</div>
+    </div>
+
+
+
+
+
+        <div class="volume-widget" id="volume-widget" role="group" aria-label="Volume control">
+            <button class="volume-toggle" id="volume-toggle" aria-label="Mute/Unmute" title="Mute/Unmute">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <path d="M3 10h4l5-4v12l-5-4H3z" fill="currentColor"></path>
+                    <path d="M16 9a3 3 0 0 1 0 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                    <path d="M18.5 7a6 6 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                    <path d="M21 5a9 9 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                </svg>
+            </button>
+            <div class="volume-slider">
+                <input id="music-volume" type="range" min="0" max="100" value="60" aria-label="Volume">
+            </div>
+        </div>
+
+        <div class="background">
+            <video autoplay="" muted="" loop="" playsinline="">
+                <source src="media/death_background.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="container">
+            <div class="profile-container">
+
+
+<div class="profile-header">
+    <div class="avatar">
+        <img src="https://avatars.githubusercontent.com/u/253971144?v=4" alt="Profile Picture" id="main-avatar" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+        <div class="avatar-decoration">
+        </div>
+    </div>
+     <div class="profile-info">
+        <div class="profile-info-top">
+            <h1>Schatten</h1>
+            <div class="badges-container">
+                <div class="badge" data-badge="lol">
+                    <img src="images/grim.webp" alt="lol">
+                </div>
+                <div class="badge" data-badge="lol">
+                    <img src="images/Red_Crown.gif" alt="lol">
+                </div>
+                <div class="badge" data-badge="lol">
+                    <img src="images/slh.gif" alt="lol">
+                </div>
+            </div>
+        </div>
+
+
+        <div class="typewriter" id="typewriter" aria-live="polite"></div>
+
+
+        <div class="discord-widget">
+            <div class="presence-nameplate"></div>
+            <div class="discord-badge-widget" aria-hidden="true"> 
+
+                                <span class="badge" 
+            data-badge="Nitro: &#10; Subscriber since 10/15/25" 
+            aria-label="Nitro: Bronze Subscriber since 10/15/25" 
+            tabindex="0">
+            <img src="https://cdn.discordapp.com/badge-icons/4f33c4a9c64ce221936bd256c356f91f.png" 
+                 alt="Nitro: Bronze 
+    Subscriber since 6/20/24" 
+                 loading="lazy">
+        </span>
+
+        <span class="badge" 
+              data-badge="Server boosting since Jun 20, 2024" 
+                  aria-label="Server boosting since Jun 20, 2024" 
+          tabindex="0">
+            <img src="images/discordboost1.svg" 
+                 alt="Server boosting since Jun 20, 2024" 
+                 loading="lazy">
+        </span>
+
+        <span class="badge" 
+            data-badge="Originally known as ! ÐΛЯK ✯ 𝓢𝓸𝓷𝓒𝓸𝓻𝓫𝓪𝓣𝓸𝓽𝓮𝓶𝓲𝓑𝓾𝓴𝓾𝓬𝓾  ✭#9350" 
+            aria-label="Originally known as ! ÐΛЯK ✯ 𝓢𝓸𝓷𝓒𝓸𝓻𝓫𝓪𝓣𝓸𝓽𝓮𝓶𝓲𝓑𝓾𝓴𝓾𝓬𝓾  ✭#9350" 
+            tabindex="0">
+            <img src="https://cdn.discordapp.com/badge-icons/6de6d34650760ba5551a79732e98ed60.png" 
+                alt="Originally known as ! ÐΛЯK ✯ 𝓢𝓸𝓷𝓒𝓸𝓻𝓫𝓪𝓣𝓸𝓽𝓮𝓶𝓲𝓑𝓾𝓴𝓾𝓬𝓾  ✭#9350" 
+                loading="lazy">
+        </span>
+
+                 </div>
+            <div class="discord-presence">
+                <div class="discord-avatar">
+                    <img src="https://cdn.discordapp.com/avatars/755408159849447555/a_6e1a7c673c8cd510bca254291ae886f4.gif?size=1024" alt="Discord Avatar" id="dc-avatar">
+                    <div class="discord-status-dot offline" id="dc-dot"></div>
+                </div>
+                <div class="discord-info">
+                    <div class="nameplate-wrap">
+                        <h1 class="username" id="dc-name">Yukleniyor...</h1>
+                        <a href="#" target="_blank" class="server-tag" title="Asus">
+                            <img src="images/kupa.png" alt="/!">
+                            TURK
+                        </a>
+                    </div>
+                    <div class="activity" id="dc-status">Currently doing nothing.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+            <div class="socials-grid">
+                <a href="https://www.youtube.com/@schattenfx" target="_blank" class="social-link-widget">
+                    <img src="images/image_51.webp" alt="My Guns">
+                    <div class="social-link-info">
+                        <span class="social-link-title">Xr</span>
+                        <span class="social-link-url">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+                                <path fill="currentColor" d="M136.37 187.53a12 12 0 0 1 0 17l-5.94 5.94a60 60 0 0 1-84.88-84.88l24.12-24.11A60 60 0 0 1 152 99a12 12 0 1 1-16 18a36 36 0 0 0-49.37 1.47l-24.1 24.08a36 36 0 0 0 50.92 50.92l5.94-5.94a12 12 0 0 1 16.98 0m74.08-142a60.09 60.09 0 0 0-84.88 0l-5.94 5.94a12 12 0 0 0 17 17l5.94-5.94a36 36 0 0 1 50.92 50.92l-24.11 24.12A36 36 0 0 1 120 139a12 12 0 1 0-16 18a60 60 0 0 0 82.3-2.43l24.12-24.11a60.09 60.09 0 0 0 .03-84.91Z"></path>
+                            </svg>
+                            youtube.com/@schattenfx
+                        </span>
+                    </div>
+                </a>
+                <a href="https://github.com/schattenxr" target="_blank" class="social-link-widget">
+                    <img src="images/image_51.webp" alt="GitHub">
+                    <div class="social-link-info">
+                        <span class="social-link-title">GitHub</span>
+                        <span class="social-link-url">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+                                <path fill="currentColor" d="M136.37 187.53a12 12 0 0 1 0 17l-5.94 5.94a60 60 0 0 1-84.88-84.88l24.12-24.11A60 60 0 0 1 152 99a12 12 0 1 1-16 18a36 36 0 0 0-49.37 1.47l-24.1 24.08a36 36 0 0 0 50.92 50.92l5.94-5.94a12 12 0 0 1 16.98 0m74.08-142a60.09 60.09 0 0 0-84.88 0l-5.94 5.94a12 12 0 0 0 17 17l5.94-5.94a36 36 0 0 1 50.92 50.92l-24.11 24.12A36 36 0 0 1 120 139a12 12 0 1 0-16 18a60 60 0 0 0 82.3-2.43l24.12-24.11a60.09 60.09 0 0 0 .03-84.91Z"></path>
+                            </svg>
+                            github.com/schattenxr
+                        </span>
+                    </div>
+                </a>
+                <a href="https://steamcommunity.com/id/enesozknn" target="_blank" class="social-link-widget">
+                    <img src="images/image_51.webp" alt="Steam">
+                    <div class="social-link-info">
+                        <span class="social-link-title">Steam</span>
+                        <span class="social-link-url">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+                                <path fill="currentColor" d="M136.37 187.53a12 12 0 0 1 0 17l-5.94 5.94a60 60 0 0 1-84.88-84.88l24.12-24.11A60 60 0 0 1 152 99a12 12 0 1 1-16 18a36 36 0 0 0-49.37 1.47l-24.1 24.08a36 36 0 0 0 50.92 50.92l5.94-5.94a12 12 0 0 1 16.98 0m74.08-142a60.09 60.09 0 0 0-84.88 0l-5.94 5.94a12 12 0 0 0 17 17l5.94-5.94a36 36 0 0 1 50.92 50.92l-24.11 24.12A36 36 0 0 1 120 139a12 12 0 1 0-16 18a60 60 0 0 0 82.3-2.43l24.12-24.11a60.09 60.09 0 0 0 .03-84.91Z"></path>
+                            </svg>
+                            steamcommunity.com/id/enesozknn
+                        </span>
+                    </div>
+                </a>
+            </div>
+
+ <div class="bottom-info">
+    <a href="https://discord.com/users/696451691377328139" target="_blank" class="discord-link">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515a.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0a12.64 12.64 0 0 0-.617-1.25a.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057a19.9 19.9 0 0 0 5.993 3.03a.078.078 0 0 0 .084-.028a14.09 14.09 0 0 0 1.226-1.994a.076.076 0 0 0-.041-.106a13.107 13.107 0 0 1-1.872-.892a.077.077 0 0 1-.008-.128a10.2 10.2 0 0 0 .372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.197.373.292a.077.077 0 0 1-.006.127a12.299 12.299 0 0 1-1.873.892a.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028a19.839 19.839 0 0 0 6.002-3.03a.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.956-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.955-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.946 2.418-2.157 2.418z"></path>
+        </svg>
+        berlinxr.cfd
+    </a>
+
+</div>
+
+            </div>
+
+            <aside class="side-cards">
+                <div class="side-card" id="spotify-card">
+                    <h4>Spotify</h4>
+                    <div class="side-row">
+                        <img id="sp-art" alt="" hidden>
+                        <div class="side-text">
+                            <strong id="sp-song">Su an bir sey calmiyor</strong>
+                            <span id="sp-artist">-</span>
+                        </div>
+                    </div>
+                    <div class="sp-bar"><div id="sp-fill"></div></div>
+                </div>
+
+                <div class="side-card">
+                    <h4>Aktivite</h4>
+                    <div class="side-row">
+                        <img id="act-icon" alt="" hidden>
+                        <div class="side-text">
+                            <strong id="act-name">Aktif degil</strong>
+                            <span id="act-detail">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a class="side-card psn-card" href="https://psnprofiles.com/xrberlin" target="_blank" rel="noopener">
+                    <h4>PSNProfiles</h4>
+                    <img src="https://card.psnprofiles.com/2/xrberlin.png" alt="xrberlin PSN karti">
+                </a>
+            </aside>
+        </div>
+
+
+
+
+<script>
+
+let hasEntered = false;
+
+document.getElementById('click-overlay').addEventListener('click', function() {
+    if (hasEntered) return;
+
+    hasEntered = true;
+
+    document.getElementById('click-overlay').classList.add('hidden');
+
+    const audio = document.getElementById('music-audio');
+    const playIcon = document.getElementById('music-play-icon');
+    const volumeSlider = document.getElementById('music-volume');
+
+    if (audio) {
+        audio.muted = false;
+        audio.volume = 0.6;
+        if (volumeSlider) volumeSlider.value = 60;
+
+        try {
+            localStorage.setItem('mp_vol', '0.6');
+            localStorage.setItem('mp_muted', 'false');
+        } catch (e) {}
+
+        audio.play().then(() => {
+            if (playIcon) playIcon.innerHTML = '<path d="M6 5h4v14H6zM14 5h4v14h-4z"></path>';
+        }).catch(() => {});
+    }
+});
+</script>
+
+<script>
+    const $card = document.querySelector('.profile-container');
+let bounds;
+
+function rotateToMouse(e) {
+  const mouseX = e.clientX;
+  const mouseY = e.clientY;
+
+  const leftX = mouseX - bounds.left;
+  const topY = mouseY - bounds.top;
+
+  const center = {
+    x: leftX - bounds.width / 2,
+    y: topY - bounds.height / 2
+  };
+
+  const distance = Math.sqrt(center.x ** 2 + center.y ** 2);
+
+  $card.style.transform = `
+    scale3d(1.05, 1.05, 1.05)
+    rotateX(${center.y / 20}deg)
+    rotateY(${-center.x / 20}deg)
+  `;
+}
+
+$card.addEventListener('mouseenter', () => {
+  bounds = $card.getBoundingClientRect();
+});
+
+$card.addEventListener('mousemove', rotateToMouse);
+
+$card.addEventListener('mouseleave', () => {
+  $card.style.transform = '';
+});
+
+</script>
+
+    <script>
+
+const texts = ["Everywhere"];
+let textIndex = 0, typewriterCharIndex = 0, isDeleting = false;
+const typewriterElement = document.getElementById('typewriter');
+
+function typewriter() {
+    const currentText = texts[textIndex];
+
+    if (isDeleting) {
+        typewriterCharIndex = Math.max(0, typewriterCharIndex - 1);
+    } else {
+        typewriterCharIndex = Math.min(currentText.length, typewriterCharIndex + 1);
+    }
+
+    const slice = currentText.substring(0, typewriterCharIndex);
+    if (typewriterElement) {
+        typewriterElement.textContent = slice.length ? slice : '\u00A0';
+    }
+
+    if (!isDeleting && typewriterCharIndex === currentText.length) {
+
+        setTimeout(() => {
+            isDeleting = true;
+            typewriter();
+        }, 2000);
+        return;
+    } else if (isDeleting && typewriterCharIndex === 0) {
+
+        isDeleting = false;
+        textIndex = (textIndex + 1) % texts.length;
+        setTimeout(typewriter, 500);
+        return;
+    }
+
+
+    const speed = isDeleting ? 50 : 100;
+    setTimeout(typewriter, speed);
+}
+
+
+setTimeout(typewriter, 1000);
+
+
+
+
+        const tabTexts = ["@Berlinxr"];
+        let tabIndex = 0;
+        let charIndex = 0;
+        let isTyping = true;
+
+        const TAB_TYPE_DELAY = 500;
+        const TAB_DELETE_DELAY = 500;
+        const TAB_PAUSE_FULL = 2000;
+
+        const TAB_PAUSE_EMPTY =  500;
+
+        let tabTimer = null;
+
+        function tabTick() {
+            const current = tabTexts[tabIndex];
+
+            if (isTyping) {
+                charIndex = Math.min(charIndex + 1, current.length);
+                document.title = current.substring(0, charIndex);
+
+                if (charIndex === current.length) {
+                    isTyping = false;
+                    tabTimer = setTimeout(tabTick, TAB_PAUSE_FULL);
+                    return;
+                }
+
+                tabTimer = setTimeout(tabTick, TAB_TYPE_DELAY);
+            } else {
+                charIndex = Math.max(charIndex - 1, 0);
+                document.title = current.substring(0, charIndex);
+
+                if (charIndex === 0) {
+                    isTyping = true;
+                    tabIndex = (tabIndex + 1) % tabTexts.length;
+                    tabTimer = setTimeout(tabTick, TAB_PAUSE_EMPTY);
+                    return;
+                }
+
+                tabTimer = setTimeout(tabTick, TAB_DELETE_DELAY);
+            }
+        }
+
+        if (tabTexts.length > 0) {
+            tabTimer = setTimeout(tabTick, TAB_TYPE_DELAY);
+        }
+
+    </script>
+
+    <script>
+(function() {
+
+    document.addEventListener('DOMContentLoaded', function() {
+    const audio = document.getElementById('music-audio');
+    const playBtn = document.getElementById('music-play');
+    const playIcon = document.getElementById('music-play-icon');
+    const progress = document.getElementById('music-progress');
+    const vol = document.getElementById('music-volume');
+    const curEl = document.getElementById('music-current');
+    const durEl = document.getElementById('music-duration');
+    const volToggle = document.getElementById('volume-toggle');
+    const volWidget = document.getElementById('volume-widget');
+
+    const playlist = [
+        {
+            title: "Tuesday",
+            artist: "Danelle Sandoval",
+            cover: "0x1900-000000-80-0-0.jpg",
+            src: "Burak Yeter - Tuesday ft. Danelle Sandoval.mp3"
+        }
+    ];
+
+    let currentTrackIndex = 0;
+
+    function updateTrackInfo() {
+        const track = playlist[currentTrackIndex];
+        const titleEl = document.querySelector('.music-title');
+        const coverEl = document.querySelector('.music-cover img');
+
+        if (titleEl) {
+            titleEl.textContent = `${track.title} ~ ${track.artist}`;
+            titleEl.title = `${track.title} ~ ${track.artist}`;
+        }
+        if (coverEl) {
+            coverEl.src = track.cover;
+            coverEl.alt = `${track.title} cover`;
+        }
+        if (audio) {
+            audio.src = track.src;
+            audioReady = false;
+            audio.load();
+        }
+    }
+
+    function playPrevious() {
+        currentTrackIndex = (currentTrackIndex - 1 + playlist.length) % playlist.length;
+        updateTrackInfo();
+
+        audio.addEventListener('canplay', () => {
+            audio.play();
+            if (playIcon) playIcon.innerHTML = '<path d="M6 5h4v14H6zM14 5h4v14h-4z"></path>';
+        }, { once: true });
+    }
+
+    function playNext() {
+        currentTrackIndex = (currentTrackIndex + 1) % playlist.length;
+        updateTrackInfo();
+
+        audio.addEventListener('canplay', () => {
+            audio.play();
+            if (playIcon) playIcon.innerHTML = '<path d="M6 5h4v14H6zM14 5h4v14h-4z"></path>';
+        }, { once: true });
+    }
+
+    if (!audio || !playBtn) {
+        return;
+    }
+
+    const isTouch = window.matchMedia && window.matchMedia('(hover: none)').matches;
+    let prevVol = 0.8;
+    let hasUserInteracted = false;
+    let isLoadingAudio = false;
+    let audioReady = false;
+
+    function fmt(t) {
+        if (!isFinite(t) || isNaN(t)) return '0:00';
+        const m = Math.floor(t / 60);
+        const s = Math.floor(t % 60).toString().padStart(2, '0');
+        return `${m}:${s}`;
+    }
+
+    function getVolumeSVG(level) {
+        const speaker = '<path d="M3 10h4l5-4v12l-5-4H3z" fill="currentColor"/>';
+        const w1 = level >= 1 ? '<path d="M16 9a3 3 0 0 1 0 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' : '';
+        const w2 = level >= 2 ? '<path d="M18.5 7a6 6 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' : '';
+        const w3 = level >= 3 ? '<path d="M21 5a9 9 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' : '';
+        return `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">${speaker}${w1}${w2}${w3}</svg>`;
+    }
+
+    function volumeLevel() {
+        if (audio.muted || audio.volume <= 0.001) return 0;
+        const v = audio.volume;
+        if (v <= 0.33) return 1;
+        if (v <= 0.66) return 2;
+        return 3;
+    }
+
+    function updateVolIcon() {
+        if (!volToggle) return;
+        const level = volumeLevel();
+        volToggle.innerHTML = getVolumeSVG(level);
+        const a11y = level === 0 ? 'Unmute' : 'Mute';
+        volToggle.setAttribute('aria-label', a11y);
+        volToggle.title = a11y;
+    }
+
+    function markUserInteraction() {
+        hasUserInteracted = true;
+        document.removeEventListener('click', markUserInteraction);
+        document.removeEventListener('keydown', markUserInteraction);
+        document.removeEventListener('touchstart', markUserInteraction);
+    }
+
+    document.addEventListener('click', markUserInteraction);
+    document.addEventListener('keydown', markUserInteraction);
+    document.addEventListener('touchstart', markUserInteraction);
+
+    try {
+        const saved = localStorage.getItem('mp_vol');
+        const init = saved !== null ? Math.min(1, Math.max(0, parseFloat(saved))) : 0.6;
+        audio.volume = init;
+        if (vol) vol.value = Math.round(init * 100);
+        prevVol = init || 0.6;
+        const savedMuted = localStorage.getItem('mp_muted') === 'true';
+        audio.muted = savedMuted;
+        if (savedMuted && vol) vol.value = 0;
+    } catch {
+        audio.volume = 0.6;
+        if (vol) vol.value = 60;
+    }
+    updateVolIcon();
+
+    audio.addEventListener('loadstart', () => {
+        isLoadingAudio = true;
+        if (curEl) curEl.textContent = 'Loading...';
+    });
+
+    audio.addEventListener('loadedmetadata', () => {
+        if (durEl) durEl.textContent = fmt(audio.duration);
+        audioReady = true;
+        isLoadingAudio = false;
+        if (curEl) curEl.textContent = '0:00';
+    });
+
+    audio.addEventListener('canplay', () => {
+        audioReady = true;
+        isLoadingAudio = false;
+    });
+
+    audio.addEventListener('canplaythrough', () => {
+        audioReady = true;
+    });
+
+    audio.addEventListener('timeupdate', () => {
+        if (curEl) curEl.textContent = fmt(audio.currentTime);
+        if (progress && audio.duration && isFinite(audio.duration)) {
+            progress.value = Math.round((audio.currentTime / audio.duration) * 100);
+        }
+    });
+
+    audio.addEventListener('ended', () => {
+        if (playIcon) playIcon.innerHTML = '<path d="M8 5v14l11-7z"></path>';
+        if (progress) progress.value = 0;
+        if (curEl) curEl.textContent = '0:00';
+        playNext();
+    });
+
+    audio.addEventListener('error', (e) => {
+        isLoadingAudio = false;
+        audioReady = false;
+
+        if (curEl) curEl.textContent = 'Error';
+        if (durEl) durEl.textContent = 'Error';
+
+        let errorMsg = 'Audio Error';
+        if (audio.error) {
+            switch (audio.error.code) {
+                case MediaError.MEDIA_ERR_ABORTED:
+                    errorMsg = 'Playback Aborted';
+                    break;
+                case MediaError.MEDIA_ERR_NETWORK:
+                    errorMsg = 'Network Error';
+                    break;
+                case MediaError.MEDIA_ERR_DECODE:
+                    errorMsg = 'Decode Error';
+                    break;
+                case MediaError.MEDIA_ERR_SRC_NOT_SUPPORTED:
+                    errorMsg = 'Format Not Supported';
+                    break;
+            }
+        }
+    });
+
+    audio.addEventListener('progress', () => {});
+    audio.addEventListener('stalled', () => {});
+    audio.addEventListener('suspend', () => {});
+    audio.addEventListener('waiting', () => {});
+
+    playBtn.addEventListener('click', async (e) => {
+        e.preventDefault();
+
+        if (!hasUserInteracted) {
+            alert('Please click anywhere on the page first to enable audio playback.');
+            return;
+        }
+
+        if (isLoadingAudio) {
+            return;
+        }
+
+        if (!audioReady) {
+            try {
+                audio.load();
+                await new Promise((resolve, reject) => {
+                    const timeout = setTimeout(() => reject(new Error('Load timeout')), 10000);
+                    audio.addEventListener('canplay', () => {
+                        clearTimeout(timeout);
+                        resolve();
+                    }, { once: true });
+                    audio.addEventListener('error', () => {
+                        clearTimeout(timeout);
+                        reject(audio.error);
+                    }, { once: true });
+                });
+            } catch (error) {
+                alert('Failed to load audio file. Please check your internet connection.');
+                return;
+            }
+        }
+
+        try {
+            if (audio.paused) {
+                if (audio.currentTime >= audio.duration) {
+                    audio.currentTime = 0;
+                }
+
+                const playPromise = audio.play();
+
+                if (playPromise !== undefined) {
+                    await playPromise;
+                    if (playIcon) playIcon.innerHTML = '<path d="M6 5h4v14H6zM14 5h4v14h-4z"></path>';
+                }
+            } else {
+                audio.pause();
+                if (playIcon) playIcon.innerHTML = '<path d="M8 5v14l11-7z"></path>';
+            }
+        } catch (error) {
+            if (curEl) curEl.textContent = 'Playback Error';
+
+            let userMessage = 'Audio playback failed. ';
+
+            if (error.name === 'NotSupportedError') {
+                userMessage += 'Audio format not supported by your browser.';
+            } else if (error.name === 'NotAllowedError') {
+                userMessage += 'Please interact with the page first (click, tap, or press a key).';
+            } else if (error.name === 'AbortError') {
+                userMessage += 'Playback was interrupted.';
+            } else {
+                userMessage += 'Please check your internet connection and try again.';
+            }
+
+            alert(userMessage);
+        }
+    });
+
+    if (progress) {
+        progress.addEventListener('input', () => {
+            if (audio.duration && isFinite(audio.duration)) {
+                audio.currentTime = (progress.value / 100) * audio.duration;
+            }
+        });
+    }
+
+    if (vol) {
+        vol.addEventListener('input', () => {
+            const v = Math.min(1, Math.max(0, vol.value / 100));
+            audio.volume = v;
+            if (v > 0 && audio.muted) {
+                audio.muted = false;
+                localStorage.setItem('mp_muted', 'false');
+            }
+            if (v > 0) prevVol = v;
+            updateVolIcon();
+            try { localStorage.setItem('mp_vol', String(v)); } catch {}
+        });
+    }
+
+    if (volToggle) {
+        volToggle.addEventListener('click', () => {
+            if (isTouch && volWidget && !volWidget.classList.contains('open')) {
+                volWidget.classList.add('open');
+                return;
+            }
+
+            if (!audio.muted && audio.volume > 0) {
+                prevVol = audio.volume || prevVol || 0.8;
+                audio.muted = true;
+                if (vol) vol.value = 0;
+                localStorage.setItem('mp_muted', 'true');
+            } else {
+                audio.muted = false;
+                const target = prevVol > 0 ? prevVol : 0.8;
+                audio.volume = target;
+                if (vol) vol.value = Math.round(target * 100);
+                localStorage.setItem('mp_vol', String(target));
+                localStorage.setItem('mp_muted', 'false');
+            }
+            updateVolIcon();
+        });
+
+        if (isTouch && volWidget) {
+            document.addEventListener('click', (ev) => {
+                if (volWidget.classList.contains('open') && !volWidget.contains(ev.target)) {
+                    volWidget.classList.remove('open');
+                }
+            });
+        }
+
+        audio.addEventListener('volumechange', updateVolIcon);
+    }
+
+    const prevBtn = document.getElementById('music-prev');
+    const nextBtn = document.getElementById('music-next');
+
+    if (prevBtn) {
+        prevBtn.addEventListener('click', playPrevious);
+    }
+
+    if (nextBtn) {
+        nextBtn.addEventListener('click', playNext);
+    }
+
+    updateTrackInfo();
+
+    audio.removeAttribute('crossorigin');
+    audio.preload = 'auto';
+    audio.load();
+
+    fetch(audio.src, { method: 'HEAD' })
+        .then(response => {
+            // Audio URL is accessible or not
+        })
+        .catch(error => {
+            // Failed to test audio URL
+        });
+    });
+})();
+</script>
+
+
+    <div class="music-player" aria-label="Music player" role="region">
+        <div class="music-cover">
+            <img src="0x1900-000000-80-0-0.jpg" alt="Track cover">
+        </div>
+
+        <div class="music-title" title="Tuesday ~ Danelle Sandoval">
+            Tuesday ~ Danelle Sandoval
+        </div>
+
+        <div class="music-controls">
+            <button class="music-btn skip" id="music-prev" aria-label="Previous track" title="Previous track">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"></path>
+                </svg>
+            </button>
+            <button class="music-btn" id="music-play" aria-label="Play/Pause" title="Play/Pause">
+                <svg id="music-play-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="2 2 20 20" fill="currentColor">
+                    <path d="M8 5v14l11-7z"></path>
+                </svg>
+            </button>
+            <button class="music-btn skip" id="music-next" aria-label="Next track" title="Next track">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M16 6h2v12h-2zm-3.5 6l-8.5 6V6z"></path>
+                </svg>
+            </button>
+        </div>
+
+
+        <div class="music-progress">
+            <span class="music-time" id="music-current">0:00</span>
+            <input id="music-progress" type="range" min="0" max="100" value="0" aria-label="Seek">
+            <span class="music-time" id="music-duration">0:00</span>
+        </div>
+
+        <audio id="music-audio" preload="auto">
+            <source src="https://r2.guns.lol/8560ef94-9f87-4207-ac67-bc43c9a8c139.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+
+<script>
+window.__BADGE_NAMES = {
+    'CertifiedModerator': 'Moderator Programs Alumni',
+    'ActiveDeveloper': 'Active Developer'
+};
+</script>
+
+
+<script>
+
+document.addEventListener('contextmenu', e => e.preventDefault());
+
+
+document.addEventListener('keydown', e => {
+
+    if (e.key === 'F12') {
+        e.preventDefault();
+        return false;
+    }
+
+
+    if (e.ctrlKey && e.shiftKey && e.key === 'I') {
+        e.preventDefault();
+        return false;
+    }
+
+
+    if (e.ctrlKey && e.shiftKey && e.key === 'J') {
+        e.preventDefault();
+        return false;
+    }
+
+
+    if (e.ctrlKey && e.key === 'u') {
+        e.preventDefault();
+        return false;
+    }
+
+
+    if (e.ctrlKey && e.shiftKey && e.key === 'C') {
+        e.preventDefault();
+        return false;
+    }
+});
+
+
+document.onselectstart = () => false;
+document.ondragstart = () => false;
+</script>
+
+<script src="lanyard.js"></script>
+</body></html>
+
+
