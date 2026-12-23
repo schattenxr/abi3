@@ -1,5 +1,6 @@
 const LANYARD_ID = '1525935501654233140';
 let spotify = null;
+let current = null;
 
 const el = id => document.getElementById(id);
 
@@ -14,6 +15,21 @@ function assetUrl(activity) {
     if (!img) return '';
     if (img.startsWith('mp:')) return 'https://media.discordapp.net/' + img.slice(3);
     return `https://cdn.discordapp.com/app-assets/${activity.application_id}/${img}.png`;
+}
+
+// Oyunun ne kadar suredir acik oldugu
+function drawElapsed() {
+    if (!current) return;
+    const parts = [current.details || current.state];
+    const start = current.timestamps && current.timestamps.start;
+    if (start) {
+        const total = Math.max(0, Math.floor((Date.now() - start) / 1000));
+        const h = Math.floor(total / 3600);
+        const m = String(Math.floor(total / 60) % 60).padStart(2, '0');
+        const sec = String(total % 60).padStart(2, '0');
+        parts.push((h ? `${h}:${m}` : m) + ':' + sec + ' suredir');
+    }
+    el('act-detail').textContent = parts.filter(Boolean).join(' · ');
 }
 
 function drawProgress() {
@@ -52,7 +68,9 @@ async function updateLanyard() {
         // 2 = Spotify, 4 = ozel durum; kalanlar oyun/uygulama
         const act = data.activities.find(a => a.type !== 2 && a.type !== 4);
         el('act-name').textContent = act ? act.name : 'Aktif degil';
-        el('act-detail').textContent = act ? (act.details || act.state || '') : '-';
+        current = act || null;
+        if (act) drawElapsed();
+        else el('act-detail').textContent = '-';
         setImg('act-icon', act ? assetUrl(act) : '');
 
         spotify = data.listening_to_spotify ? data.spotify : null;
@@ -68,6 +86,7 @@ async function updateLanyard() {
 updateLanyard();
 setInterval(updateLanyard, 10000);
 setInterval(drawProgress, 1000);
+setInterval(drawElapsed, 1000);
 
 // Discord resmi acilmazsa (orn. erisim engeli) GitHub avatarini goster
 const YEDEK_AVATAR = 'https://avatars.githubusercontent.com/u/253971144?v=4';
