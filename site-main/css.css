@@ -1539,3 +1539,31 @@ html, body { overflow-x: hidden; }
 }
 
 .side-card h4 { font-family: 'Raleway', sans-serif; font-weight: 360; }
+
+/* Yeni ses butonu */
+.volume-widget {
+    left: auto; right: 12px; flex-direction: row-reverse;
+    padding: 4px; border-radius: 14px;
+    background: rgba(10, 10, 10, .75); border: 1px solid rgba(255, 255, 255, .18);
+    box-shadow: none;
+}
+.volume-toggle { width: 38px; height: 38px; }
+.volume-toggle svg { display: none; }
+.volume-toggle::before {
+    content: ''; width: 20px; height: 18px;
+    background:
+        linear-gradient(#fff, #fff) 0 100% / 3px 40% no-repeat,
+        linear-gradient(#fff, #fff) 5.67px 100% / 3px 100% no-repeat,
+        linear-gradient(#fff, #fff) 11.33px 100% / 3px 60% no-repeat,
+        linear-gradient(#fff, #fff) 100% 100% / 3px 80% no-repeat;
+    animation: eko .9s ease-in-out infinite alternate;
+}
+/* ses kapaliyken */
+.volume-toggle[aria-label="Unmute"]::before { animation: none; background-size: 3px 3px; opacity: .45; }
+@keyframes eko {
+    33% { background-size: 3px 90%, 3px 45%, 3px 100%, 3px 35%; }
+    66% { background-size: 3px 55%, 3px 75%, 3px 30%, 3px 100%; }
+    100% { background-size: 3px 100%, 3px 55%, 3px 80%, 3px 50%; }
+}
+.volume-slider input[type="range"]::-webkit-slider-thumb { width: 4px; height: 16px; border-radius: 2px; border: 0; margin-top: -5px; }
+.volume-slider input[type="range"]::-moz-range-thumb { width: 4px; height: 16px; border-radius: 2px; border: 0; }
